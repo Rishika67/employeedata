@@ -1,0 +1,56 @@
+<mvc:View controllerName="app.employeeinfo.controller.EmployeeForm" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:f="sap.ui.layout.form"> 
+  <Page id="page" title="{i18n>Employee Details}"> 
+    <content> 
+      <VBox width="100%" alignItems="Center"> 
+        <f:SimpleForm id="employeeForm" width="700px" editable="false">  
+
+          <Label id="lblName" text="Name"/> 
+          <Input id="inpName" value="" liveChange="onNameChange"/> 
+
+          <Label id="lblCity" text="City"/> 
+          <Input id="inpCity" value=""/> 
+
+          <Label id="lblEmpId" text="Employee ID"/> 
+          <Input id="inpEmpId" value="" type="Number"/> 
+
+          <Label id="lblEmail" text="Email ID"/> 
+          <Input id="inpEmail" value="" type="Email"/> 
+
+          <Label id="lblEmpty"/> 
+          <HBox id="actionsBox" justifyContent="End"> 
+            <Button id="btnSubmit" text="Button" press="onSubmit" type="Emphasized"/> 
+          </HBox>
+        </f:SimpleForm> 
+      </VBox> 
+
+      <Label/> 
+      <ObjectAttribute title="Submitted Details"></ObjectAttribute> 
+
+      <VBox width="100%" alignItems="Center"> 
+        <Table id="employeeTable" width="700px" items="{tableModel>/employees}" inset="false">  
+
+          <columns> 
+            <Column id="colName"><Text text="Name"/></Column> 
+            <Column id="colCity"><Text text="City"/></Column> 
+            <Column id="colEmpId"><Text text="Employee ID"/></Column> 
+            <Column id="colEmail"><Text text="Email"/></Column> 
+          </columns>
+
+          <items> 
+            <ColumnListItem> 
+              <cells> 
+                <Text text="{tableModel>name}"/> 
+                <Text text="{tableModel>city}"/> 
+                <Text text="{tableModel>empId}"/> 
+                <Text text="{tableModel>email}"/> 
+              </cells>
+            </ColumnListItem>
+          </items>
+        </Table> 
+
+      </VBox> 
+
+    </content> 
+  </Page> 
+</mvc:View> 
+

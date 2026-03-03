@@ -1,0 +1,42 @@
+<!-- <mvc:View
+    controllerName="app.employeeinfo.controller.EmployeeTable"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="employeeTablePage" title="Submitted Employee Details">
+        <content>
+
+            <VBox width="100%" alignItems="Center" justifyContent="Center">
+
+                <Table
+                    id="employeeTable"
+                    width="700px"
+                    items="{tableModel>/employees}"
+                    inset="false">
+
+                    <columns>
+                        <Column id="colName"><Text text="Name"/></Column>
+                        <Column id="colCity"><Text text="City"/></Column>
+                        <Column id="colEmpId"><Text text="Employee ID"/></Column>
+                        <Column id="colEmail"><Text text="Email"/></Column>
+                    </columns>
+
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{tableModel>name}" />
+                                <Text text="{tableModel>city}" />
+                                <Text text="{tableModel>empId}" />
+                                <Text text="{tableModel>email}" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+
+                <Button text="Back" press="onBack" type="Default"/>
+            </VBox>
+
+        </content>
+    </Page>
+
+</mvc:View> -->
